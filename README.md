@@ -1,17 +1,44 @@
-# pm_pertemuan_01_4242550004
+Flutter Hello World - Pertemuan 01
+## Identitas
 
-A new Flutter project.
+Nama = M. Zikry Sahendra Chan 
+NIM  = 4242550004 
+Kelas = PSIK - 24C 
+Mata Kuliah = Pemrograman Mobile 
 
-## Getting Started
+## Versi Flutter
 
-This project is a starting point for a Flutter application.
+- Flutter 3.50.1
+- Dart 3.14.0
+- Android Studio
+- Visual Studio Code
+- Git dan GitHub
 
-A few resources to get you started if this is your first Flutter project:
+## Fitur Aplikasi
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Aplikasi Hello World memiliki beberapa komponen:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Menampilkan tulisan Hello, World!
+- Menampilkan nama, NIM, dan kelas mahasiswa.
+- Menggunakan widget Icon dan CircleAvatar.
+- Menggunakan ElevatedButton sebagai tombol interaktif.
+- Menampilkan pesan SnackBar ketika tombol ditekan.
+
+## Tampilan Aplikasi
+
+![Aplikasi Hello World](screenshots/aplikasi-hello-world.png)
+
+## Lingkungan Pengembangan
+
+### Flutter Version
+
+```text
+Flutter 3.50.1 • channel stable
+Framework • revision ae9b586f34
+Engine • revision 4d35714800
+Tools • Dart 3.14.0 • DevTools 2.61.0
+```
+
+### Flutter Doctor
+
+![Flutter Doctor](screenshots/flutter-doctor.png)
