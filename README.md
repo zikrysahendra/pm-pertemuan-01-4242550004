@@ -81,7 +81,7 @@ Proses pengerjaan proyek didokumentasikan menggunakan Git dengan beberapa tahapa
 | Add project documentation and environment details | Penambahan dokumentasi proyek |
 | Complete README with comparison essay and troubleshooting | Penyelesaian dokumentasi, kendala, dan esai |
 
-## 9. Cara Menjalankan Aplikasi
+## 8. Cara Menjalankan Aplikasi
 
 1. Pastikan Flutter SDK sudah terinstal.
 2. Buka folder proyek melalui Visual Studio Code.
