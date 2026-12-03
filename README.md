@@ -2,10 +2,12 @@
 
 ## 1. Identitas
 
-Nama = M. Zikry Sahendra Chan
-NIM = 4242550004 
-Kelas = PSIK - 24C 
-Mata Kuliah = Pemrograman Mobile 
+| Keterangan | Informasi |
+|---|---|
+| Nama | M. Zikry Sahendra Chan |
+| NIM | 4242550004 |
+| Kelas | PSIK - 24C |
+| Mata Kuliah | Pemrograman Mobile |
 
 
 ## 2. Fitur Aplikasi
