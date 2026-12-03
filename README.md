@@ -92,3 +92,6 @@ Proses pengerjaan proyek didokumentasikan menggunakan Git dengan beberapa tahapa
 flutter pub get
 flutter run
 ```
+## 9. Penggunaan AI
+
+Membantu dalam error installasi android studio serta penulisan source code
