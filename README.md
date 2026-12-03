@@ -59,7 +59,7 @@ Selama proses pengembangan aplikasi, terdapat beberapa kendala yang ditemukan:
 
 **Solusi:** Menginstal Android NDK versi `28.2.13676358` melalui SDK Manager pada Android Studio. Setelah instalasi selesai, menjalankan `flutter clean`, `flutter pub get`, dan `flutter run` kembali hingga aplikasi berhasil dijalankan.
 
-## 7. Perbandingan Native, Hybrid, dan Cross-platform
+## 6. Perbandingan Native, Hybrid, dan Cross-platform
 
 Pengembangan aplikasi mobile dapat dilakukan melalui pendekatan Native, Hybrid, dan Cross-platform. Ketiganya memiliki perbedaan dalam teknologi, proses pengembangan, serta hasil aplikasi yang dihasilkan.
 
@@ -71,7 +71,7 @@ Cross-platform memungkinkan pengembang membuat aplikasi untuk beberapa sistem op
 
 Dengan demikian, pemilihan pendekatan pengembangan perlu disesuaikan dengan kebutuhan aplikasi, target platform, performa, dan sumber daya pengembangan yang tersedia.
 
-## 8. Riwayat Pengembangan
+## 7. Riwayat Pengembangan
 
 Proses pengerjaan proyek didokumentasikan menggunakan Git dengan beberapa tahapan commit.
 
